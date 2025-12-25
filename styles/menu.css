@@ -1,0 +1,30 @@
+#main-menu {
+  position: absolute;
+  inset: 0;
+  background: rgba(5,5,16,0.9);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 10;
+}
+
+.menu-content { text-align: center; }
+
+.glitch {
+  font-size: 64px;
+  text-shadow: 0 0 20px #00ffff;
+}
+
+.subtitle {
+  color: #ff00ff;
+  margin-bottom: 30px;
+}
+
+#playBtn {
+  font-size: 22px;
+  padding: 15px 40px;
+  border: 2px solid #00ffff;
+  background: transparent;
+  color: #00ffff;
+  cursor: pointer;
+}

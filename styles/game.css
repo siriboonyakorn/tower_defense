@@ -1,0 +1,13 @@
+canvas {
+  border: 1px solid #333;
+  box-shadow: 0 0 30px rgba(0,255,255,0.2);
+}
+
+#tower-panel {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: rgba(10,10,20,0.95);
+  padding: 14px;
+  border: 1px solid #00ffff;
+}

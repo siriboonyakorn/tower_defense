@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Neon Defense</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      background: #050510;
+      color: #00ffff;
+      font-family: Orbitron, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      overflow: hidden;
+    }
+
+    #launch {
+      position: absolute;
+      padding: 20px 50px;
+      font-size: 22px;
+      background: transparent;
+      color: #00ffff;
+      border: 2px solid #00ffff;
+      cursor: pointer;
+      z-index: 10;
+    }
+
+    canvas {
+      display: none;
+      border: 1px solid #333;
+      box-shadow: 0 0 30px rgba(0,255,255,0.2);
+    }
+  </style>
+</head>
+
+<body>
+
+<button id="launch">INITIALIZE SYSTEM</button>
+
+<canvas id="game" width="800" height="480"></canvas>
+
+<script src="game.js"></script>
+</body>
+</html>
